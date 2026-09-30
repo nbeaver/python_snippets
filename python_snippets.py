@@ -131,7 +131,14 @@ for key, val in sorted(mydict.items(), key=lambda x: x[1]):
 
 # https://stackoverflow.com/questions/674509/how-do-i-iterate-over-a-python-dictionary-ordered-by-values
 
-# Iterable unpacking in function calls.
+# Iterable unpacking with star expressions.
+mylist = ["first", 2, 3, 4, 5, "last"]
+first, *middle, last = mylist
+# first = "first"
+# middle = [2, 3, 4, 5]
+# last = "last"
+
+# Iterable unpacking with star expressions in function calls.
 mylist = [1, 2, 3]
 mydict = {"arg1": "a", "arg2": 12, "arg3": 2.71}
 

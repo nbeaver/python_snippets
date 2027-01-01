@@ -940,3 +940,17 @@ df.to_csv('output.tsv', sep='\t', index=False)
 
 # Sum a column.
 df['column1'].sum()
+
+# Writing JSON to file.
+import json
+# All keys must be strings.
+info = {'1': ['example1', 'example2', 3], '2': ['example4', 'example5', 6]}
+with open("out.json", 'w') as fp:
+    json.dump(
+        info,
+        fp,
+        ensure_ascii=False,
+        indent='  ',
+        separators=(',', ': '),
+        sort_keys=True,
+    )
